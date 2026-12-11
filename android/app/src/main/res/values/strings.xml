@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MR ISLAM</string>
+    <string name="title_activity_main">MR ISLAM - مستر إسلام</string>
+    <string name="package_name">com.mrislam.assistant</string>
+    <string name="custom_url_scheme">com.mrislam.assistant</string>
+</resources>

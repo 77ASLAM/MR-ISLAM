@@ -1,0 +1,10 @@
+{
+  "name": "MR ISLAM - مستر إسلام",
+  "description": "مساعد ذكاء اصطناعي شخصي متحدث بالعربية مع شخصية ثلاثية الأبعاد متحركة وذاكرة شخصية محمية بالخصوصية.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

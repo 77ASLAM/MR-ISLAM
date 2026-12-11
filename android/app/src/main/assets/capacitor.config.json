@@ -1,0 +1,29 @@
+{
+	"appId": "com.mrislam.assistant",
+	"appName": "MR ISLAM",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"allowNavigation": [
+			"*"
+		]
+	},
+	"android": {
+		"backgroundColor": "#05070E",
+		"allowMixedContent": false,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 1200,
+			"launchAutoHide": true,
+			"backgroundColor": "#05070E",
+			"showSpinner": false
+		},
+		"StatusBar": {
+			"style": "DARK",
+			"backgroundColor": "#05070E",
+			"overlaysWebView": false
+		}
+	}
+}
